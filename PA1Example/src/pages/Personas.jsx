@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { getVisitantes, deleteVisitante } from "../services/visitanteService";
+import { getVisitantes, deleteVisitante } from "../services/VisitanteService";
 
 function Personas() {
   const [visitantes, setVisitantes] = useState([]);

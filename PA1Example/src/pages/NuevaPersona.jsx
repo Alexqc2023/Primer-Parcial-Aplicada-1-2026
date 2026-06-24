@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { createVisitante } from "../services/visitanteService";
+import { createVisitante } from "../services/VisitanteService";
 
 function NuevaPersona() {
   const [nombre, setNombre] = useState("");

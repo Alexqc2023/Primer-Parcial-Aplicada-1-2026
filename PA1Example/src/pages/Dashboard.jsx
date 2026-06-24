@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { getVisitantes } from "../services/visitanteService";
+import { getVisitantes } from "../services/VisitanteService";
 
 function Dashboard() {
   const [visitantes, setVisitantes] = useState([]);
