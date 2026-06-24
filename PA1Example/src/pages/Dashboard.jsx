@@ -33,26 +33,33 @@ function Dashboard() {
 
   return (
     <>
-      <h2 className="mb-4">Dashboard Estadistico</h2>
+      <h2 className="mb-4">
+        Dashboard Estadistico
+        </h2>
 
       <div className="row">
         <div className="col-md-4 mb-3">
           <div className="card bg-primary text-white text-center p-3 shadow-sm">
-            <h5>Total Visitantes</h5>
+            <h5>
+              Total Visitantes</h5>
             <h2>{totalVisitantes}</h2>
           </div>
         </div>
 
         <div className="col-md-4 mb-3">
           <div className="card bg-success text-white text-center p-3 shadow-sm">
-            <h5>Registrados Hoy</h5>
+            <h5>
+              Registrados Hoy
+              </h5>
             <h2>{registradosHoy}</h2>
           </div>
         </div>
 
         <div className="col-md-4 mb-3">
           <div className="card bg-warning text-dark text-center p-3 shadow-sm">
-            <h5>Motivo Mas Frecuente</h5>
+            <h5>
+              Motivo Mas Frecuente
+              </h5>
             <h4>{calcularMotivoFrecuente()}</h4>
           </div>
         </div>
